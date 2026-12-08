@@ -8,7 +8,7 @@ const emptyMessage = document.getElementById("emptyMessage");
 const formMessage = document.getElementById("formMessage");
 
 let apiPosts = [];
-
+// Amelioration des fonctionnalites JavaScript
 const demoPosts = [
     {
         id: 1,
