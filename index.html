@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Éclat — Mini Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="logo" href="#">éclat<span>.</span></a>
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#articles">Articles</a>
+            <a href="#ajouter">Écrire un article</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="accueil">
+            <div class="hero-text">
+                <p class="eyebrow">LE BLOG QUI INSPIRE</p>
+                <h1>Des idées, des histoires<br>et un peu de <em>beauté.</em></h1>
+                <p class="hero-description">Un petit espace pour partager des découvertes, des passions et des pensées du quotidien.</p>
+                <a class="primary-link" href="#articles">Découvrir les articles <span>→</span></a>
+            </div>
+            <div class="hero-art">
+                <img src="images/hero.svg" alt="Illustration décorative de lecture">
+            </div>
+            <div class="hero-note">Prends un café,<br>et prends le temps. ☕</div>
+        </section>
+
+        <section class="articles-section" id="articles">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">À LIRE EN CE MOMENT</p>
+                    <h2>Nos derniers articles</h2>
+                </div>
+                <span class="article-count" id="articleCount">0 articles</span>
+            </div>
+
+            <div class="search-row">
+                <span class="search-icon">⌕</span>
+                <input type="search" id="searchInput" placeholder="Rechercher un article..." aria-label="Rechercher un article">
+            </div>
+
+            <div class="articles-grid" id="postsContainer"></div>
+            <p class="empty-message" id="emptyMessage" hidden>Aucun article trouvé. Essaie un autre mot-clé.</p>
+        </section>
+
+        <section class="add-section" id="ajouter">
+            <div class="add-intro">
+                <p class="eyebrow">À TON TOUR</p>
+                <h2>Une idée à partager ?</h2>
+                <p>Écris ton article et ajoute-le au blog. Il sera enregistré dans ce navigateur.</p>
+                <div class="small-decoration">✳</div>
+            </div>
+
+            <form id="postForm" class="post-form">
+                <label for="title">Titre de l'article</label>
+                <input type="text" id="title" placeholder="Ex. Un week-end à la mer" required maxlength="90">
+
+                <div class="form-two-columns">
+                    <div>
+                        <label for="author">Auteur</label>
+                        <input type="text" id="author" placeholder="Ton prénom" required maxlength="40">
+                    </div>
+                    <div>
+                        <label for="image">Lien de l'image (facultatif)</label>
+                        <input type="url" id="image" placeholder="https://...">
+                    </div>
+                </div>
+
+                <label for="body">Contenu</label>
+                <textarea id="body" rows="5" placeholder="Raconte ton histoire..." required></textarea>
+                <button class="submit-button" type="submit">Publier l'article <span>→</span></button>
+                <p class="form-message" id="formMessage" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="logo" href="#">éclat<span>.</span></a>
+        <p>Un blog personnel pour les idées qui méritent d'être partagées.</p>
+        <span>© 2026 — Mini Blog</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
